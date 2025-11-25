@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>wordDetecter</title>
+    <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+
+
+    <section>
+        <div class="card">
+
+            <div class="header">
+                <h2>give a single character: </h2>
+                <p>the result will show bellow: </p>
+                
+                <div class="inpt">
+                    <input type="text" id="inpt" placeholder="Enter a Character"  maxlength="1"  oninput="displayChar(this.value)" >
+                </div>
+
+            </div>
+
+            <div class="resultBox"> 
+                <textarea name="result" id="result" readonly></textarea>
+                <p id="status"></p>
+            </div>
+        </div>
+    </section>
+    <script src="src/main.js"></script>
+</body>
+</html>
